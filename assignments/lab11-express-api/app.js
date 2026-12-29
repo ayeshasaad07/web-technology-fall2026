@@ -5,8 +5,8 @@ export const app = express();
 
 // Starter data (keep whatever initial books/nextId your starter file provided)
 const books = [
-  { id: 1, title: "Clean Code", author: "Robert C. Martin" },
-  { id: 2, title: "You Don't Know JS", author: "Kyle Simpson" },
+  { id: 1, title: "Clean Code", author: "Robert Martin" },
+  { id: 2, title: "Eloquent JavaScript", author: "Marijn Haverbeke" },
 ];
 let nextId = 3;
 
